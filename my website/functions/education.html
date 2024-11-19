@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="icon" type="image/x-icon" href="Untitled design.png" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <link rel="stylesheet" a href="styles.css" />
+    <link rel="stylesheet" a href="mobile.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Sonu Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background-color: black;
+        overflow-y: hidden;
+        -webkit-user-select: none !important;
+        -moz-user-select: none !important;
+        -ms-user-select: none !important;
+        user-select: none !important;
+        color: white;
+        font-family: poppins, sans-serif;
+        margin: 0;
+        padding: 0;
+
+        transition: opacity 3s ease-in-out;
+      }
+
+      * {
+        -webkit-tap-highlight-color: transparent;
+        margin: 0;
+        padding: 0;
+        font-family: poppins;
+        color: white;
+      }
+
+      .grid::-webkit-scrollbar {
+        width: 2px;
+      }
+
+      .grid::-webkit-scrollbar-track {
+        background: transparent;
+      }
+
+      .grid::-webkit-scrollbar-thumb {
+        background-color: purple;
+        border-radius: 10px;
+      }
+
+      #college-name {
+        font-weight: 500;
+        z-index: 1;
+      }
+
+      .section {
+        padding: 50px 0px 10px 120px;
+      }
+
+      .internship {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: relative;
+        top: 6rem;
+      }
+
+      .grid {
+        display: flex;
+        margin-top: 40px;
+        overflow-y: scroll;
+        gap: 20px;
+        padding-right: 50px;
+      }
+      .list {
+        background: linear-gradient(167deg, #000 21%, #273a3a);
+        box-sizing: border-box;
+        overflow: hidden;
+        max-height: 220px;
+        width: 500px;
+        border-radius: 8px;
+        transition: all 1.8s step-end;
+        border: 1px solid rgb(59, 58, 58);
+      }
+
+      .list:hover {
+        max-height: 220px;
+      }
+
+      .college {
+        padding: 20px;
+      }
+
+      .img-section img {
+        height: 300px;
+        width: 100%;
+        position: relative;
+        transform: translateY(80px);
+        transition: transform 0.4s ease;
+      }
+
+      .list:hover img {
+        transform: translateY(-230px);
+      }
+
+      #college-name {
+        font-size: 25px;
+      }
+      #college-name i {
+        font-size: initial;
+      }
+
+      h3 {
+        color: purple;
+        font-size: 4rem;
+        position: fixed;
+        animation: about 2s ease forwards;
+        top: 0rem;
+      }
+
+      h3::first-letter {
+        font-size: 6rem;
+      }
+
+      p {
+        font-size: 15px;
+        color: silver;
+      }
+
+      a {
+        text-decoration: none;
+        background-color: transparent;
+        display: inline;
+      }
+
+      .calander {
+        display: flex;
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        font-size: 1.2rem;
+        gap: 3px;
+        padding-bottom: 10px;
+      }
+
+      .date {
+        color: blueviolet;
+        font-weight: 500;
+      }
+
+      .list i {
+        color: blueviolet;
+        padding-right: 8px;
+      }
+
+      .animate {
+        animation: about 2s ease-in-out forwards;
+      }
+
+      .list,
+      .back {
+        opacity: 1;
+        transition: opacity 1s ease-in-out;
+      }
+
+      .list.hide,
+      .back.hide {
+        opacity: 0;
+      }
+
+      .list.show,
+      .back.show {
+        animation: fadeIn 2s ease-in-out;
+        transition: opacity 0.5s ease-in-out;
+      }
+
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+          background: linear-gradient(167deg, #000 21%, #273a3a);
+        }
+      }
+
+      @media screen and (max-width: 427px) {
+        body {
+          overflow-x: hidden;
+          background: radial-gradient(
+            circle at 74.1% 38.8%,
+            rgb(35, 36, 36) 0%,
+            rgb(0, 0, 0) 99.8%
+          );
+        }
+
+        .section {
+          padding: 10px 0px 0px 0px;
+        }
+
+        .internship {
+          left: 0px;
+          top: 7rem;
+        }
+
+        .grid {
+          display: inline-block;
+          flex-direction: column;
+          gap: 30px;
+          align-items: center;
+          overflow: hidden;
+          padding: 0px 5px 30px 5px;
+          height: 70vh;
+          overflow-y: scroll;
+          margin: 15px 0px 0px 0px;
+        }
+        
+        .list {
+          justify-content: center;
+          width: 100%;
+          margin-top: 10px;
+          max-height: 230px;
+          border-radius: 10px;
+          flex-wrap: wrap;
+        }
+
+        .list:hover img {
+          transform: translateY(-240px);
+          max-height: 260px;
+        }
+
+        h3 {
+          font-size: 3rem;
+          top: 0rem;
+          left: 20px;
+        }
+
+        p {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="section">
+      <div class="internship">
+        <h3>Education.</h3>
+
+        <div class="grid">
+          <div class="list">
+            <div class="college">
+              <span
+                style="
+                  color: white;
+                  font-family: Verdana, Geneva, Tahoma, sans-serif;
+                "
+                class="calander"
+                id="college-name"
+                >Government Polytechnic Darbhanga
+                <div class="date">
+                  <i class="fa-solid fa-calendar-days"></i><i>2021 - 2024</i>
+                </div>
+              </span>
+
+              <p id="li2">
+                I completed my Diploma in Computer Science and Engineering with
+                9.08 CGPA, and also received annual awards for outstanding
+                academic achievement.
+              </p>
+            </div>
+
+            <div class="img-section">
+              <img
+                src="WhatsApp Image 2023-04-19 at 18.25.37.jpg"
+                alt="college image"
+              />
+            </div>
+          </div>
+          <div class="list">
+            <div class="college">
+              <span
+                style="
+                  color: white;
+                  font-family: Verdana, Geneva, Tahoma, sans-serif;
+                "
+                class="calander"
+                id="college-name"
+                >RDS College, Muzaffarpur
+                <div class="date">
+                  <i class="fa-solid fa-calendar-days"></i><i>2019 - 2021</i>
+                </div>
+              </span>
+
+              <p id="li4">
+                I completed my Higher Secondary (12th) education at Ramdayalu
+                Singh College, Muzaffarpur, where I studied Science with
+                Mathematics.
+              </p>
+            </div>
+
+            <div class="img-section">
+              <img src="rds.jpg" alt="college image" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const animationElements = document.querySelectorAll(".list, .back");
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("show"); // Add 'show' class when in view
+                entry.target.classList.remove("hide"); // Remove 'hide' class
+              } else {
+                entry.target.classList.add("hide"); // Add 'hide' class when out of view
+                entry.target.classList.remove("show"); // Remove 'show' class
+              }
+            });
+          },
+          { threshold: 0.2 }
+        ); // Adjust the threshold as needed
+
+        animationElements.forEach((element) => {
+          observer.observe(element); // Observe each element
+        });
+      });
+    </script>
+  </body>
+</html>

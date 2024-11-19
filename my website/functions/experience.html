@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="icon" type="image/x-icon" href="Untitled design.png" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <link rel="stylesheet" a href="styles.css" />
+    <link rel="stylesheet" a href="mobile.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Sonu Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        overflow-y: hidden;
+        background-color: black;
+
+        -webkit-user-select: none !important;
+        -moz-user-select: none !important;
+        -ms-user-select: none !important;
+        user-select: none !important;
+      }
+
+      * {
+        -webkit-tap-highlight-color: transparent;
+
+        color: white;
+        margin: 0px;
+        padding: 0px;
+        font-family: poppins;
+      }
+
+      .inner-aboutt::-webkit-scrollbar {
+        width: 2px;
+      }
+
+      .inner-aboutt::-webkit-scrollbar-track {
+        background: transparent;
+      }
+
+      .inner-aboutt::-webkit-scrollbar-thumb {
+        background-color: purple;
+        border-radius: 10px;
+      }
+
+      .section {
+        display: flex;
+        justify-content: space-between;
+        padding: 0px 0px 70px 20px;
+
+        align-items: center;
+      }
+
+      @keyframes opacity {
+        0% {
+          opacity: 0;
+          top: 5rem;
+        }
+
+        100% {
+          opacity: 0.1;
+          top: 7.5rem;
+        }
+      }
+
+      .inner-aboutt {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: relative;
+        right: -3rem;
+        width: 50%;
+        top: 8.5rem;
+        height: 62vh;
+        overflow: hidden;
+        overflow-y: scroll;
+        padding: 30px 30px 30px 30px;
+      }
+
+      h3::first-letter {
+        font-size: 6rem;
+      }
+
+      h3 {
+        position: fixed;
+        top: 3px;
+        bottom: 3;
+        color: purple;
+        font-size: 4rem;
+      }
+
+      p,
+      li {
+        color: aliceblue;
+        font-size: 15px;
+      }
+
+      li {
+        margin-top: 15px;
+        list-style-type: disc;
+      }
+
+      li::marker {
+        color: purple;
+      }
+
+      a {
+        text-decoration: none;
+        background-color: transparent;
+        display: inline;
+      }
+
+      .image-section {
+        display: flex;
+        overflow: hidden;
+        position: relative;
+        top: 5rem;
+        right: 7.3rem;
+        animation: Shake 1.5s ease-in-out infinite alternate;
+      }
+
+      @keyframes Shake {
+        0% {
+          top: 5rem;
+        }
+
+        100% {
+          top: 6rem;
+        }
+      }
+
+      img {
+        object-fit: contain;
+        height: 25rem;
+        width: 25rem;
+        position: relative;
+      }
+
+      #about {
+        animation: about 2s ease forwards;
+      }
+
+      @keyframes about {
+        0% {
+          opacity: 0;
+          transform: translateY(-40px);
+        }
+      }
+
+      #hello {
+        animation: about 2s ease forwards;
+        animation-delay: 0.5s;
+        opacity: 0;
+        padding-top: 40px;
+      }
+
+      @keyframes about {
+        0% {
+          opacity: 0;
+          transform: translateY(-40px);
+        }
+
+        100% {
+          opacity: 1;
+        }
+      }
+
+      #am {
+        animation: about 2s ease forwards;
+        animation-delay: 0.7s;
+        opacity: 0;
+      }
+
+      @keyframes about {
+        0% {
+          opacity: 0;
+          transform: translateY(-40px);
+        }
+
+        100% {
+          opacity: 1;
+        }
+      }
+
+      #li1 {
+        animation: about 2s ease forwards;
+        animation-delay: 1s;
+        opacity: 0;
+      }
+
+      @keyframes about {
+        0% {
+          opacity: 0;
+          transform: translateY(-40px);
+        }
+
+        100% {
+          opacity: 1;
+        }
+      }
+
+      #li2 {
+        animation: about 2s ease forwards;
+        animation-delay: 1.4s;
+        opacity: 0;
+      }
+
+      @keyframes about {
+        0% {
+          opacity: 0;
+          transform: translateY(-40px);
+        }
+
+        100% {
+          opacity: 1;
+        }
+      }
+
+      .back {
+        animation: about 2.5s ease forwards;
+        animation-delay: 2s;
+        opacity: 0;
+      }
+
+      @keyframes about {
+        0% {
+          opacity: 0;
+          transform: translateY(-20px);
+        }
+
+        100% {
+          opacity: 1;
+        }
+      }
+
+      .animate {
+        animation: about 2s ease-in-out forwards;
+      }
+
+      .list,
+      .back {
+        opacity: 1;
+        /* Start with full opacity */
+        transition: opacity 1s ease-in-out;
+        /* Fade in/out effect */
+      }
+
+      .list.hide,
+      .back.hide {
+        opacity: 0;
+        /* Fade out to 0 */
+      }
+
+      .list.show,
+      .back.show {
+        animation: fadeIn 2s ease-in-out;
+        /* Entrance animation */
+      }
+
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+          transform: translateY(-20px);
+          /* Translate up */
+        }
+
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+          /* Reset translation */
+        }
+      }
+
+      /* Media Queries for Mobile Responsiveness */
+
+      @media screen and (max-width: 427px) {
+        body {
+          overflow-x: hidden;
+          overflow-y: hidden;
+          background: radial-gradient(
+            circle at 74.1% 38.8%,
+            rgb(32, 32, 32) 0%,
+            rgb(0, 0, 0) 99.8%
+          );
+        }
+
+        .section {
+          flex-direction: column;
+
+          padding: 20px 20px 0px 20px;
+        }
+
+        h3 {
+          font-size: 48px;
+          left: 22px;
+        }
+
+        .inner-aboutt {
+          width: 90%;
+          flex-direction: column;
+          z-index: 1;
+          right: 0rem;
+          justify-content: flex-start;
+          top: 7.5rem;
+          height: 65vh;
+          overflow: hidden;
+          overflow-y: scroll;
+          padding: 10px 37px 20px 35px;
+          margin-bottom: 20px;
+        }
+
+        .image-section {
+          display: none;
+        }
+        #hello {
+          padding-top: 0px;
+        }
+        p,
+        li {
+          color: silver;
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="section">
+      <div class="inner-aboutt">
+        <h3 id="about">Experience.</h3>
+        <p id="hello">
+          As a fresher, I have no work experience in any company, but I have do
+          some projects using HTML, CSS and Javascript during my internship.
+        </p>
+        <ul>
+          <li id="li1">
+            <b>Personal Web Development Projects.</b><br />
+            <i>July 2023 - Present</i>
+          </li>
+          <li id="li2">
+            <b>Brainwave Matrix Solutions -</b><br /><i> October 2024 </i><br />
+
+            Currently working on web development projects, contributing to
+            design and functionality enhancements for clients.
+          </li>
+          <li id="li2">
+            <b>OctaNet Services Pvt Ltd – </b><br /><i> August 2024 </i><br />
+
+            <p>I developed a service booking Landing page.</p>
+            <p style="padding-top: 8px">
+              I also built a to-do list web app that lets users easily create
+              and manage tasks.
+            </p>
+          </li>
+          <li id="li2">
+            <b>Grappltech -</b><br /><i> July 2024 </i><br />Contributed to the
+            hero section of a website, working closely with the team on design
+            and structure.
+          </li>
+        </ul>
+      </div>
+      <div class="image-section">
+        <img src="yrmws249.png" class="shake-image" />
+      </div>
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const animationElements = document.querySelectorAll(
+          "img, #about, #hello, #am, #li1, #li2, #li8, #li3, #li4, #li5, #li6, #li7, .back"
+        );
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("show"); // Add 'show' class when in view
+                entry.target.classList.remove("hide"); // Remove 'hide' class
+              } else {
+                entry.target.classList.add("hide"); // Add 'hide' class when out of view
+                entry.target.classList.remove("show"); // Remove 'show' class
+              }
+            });
+          },
+          { threshold: 0.6 }
+        ); // Adjust the threshold as needed
+
+        animationElements.forEach((element) => {
+          observer.observe(element); // Observe each element
+        });
+      });
+    </script>
+  </body>
+</html>
